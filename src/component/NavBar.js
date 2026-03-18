@@ -17,12 +17,15 @@ export default function NavBar() {
 
 
     return(
-        <nav>
-            <li><Link href="/">Home</Link></li>
-            <li><Link href="/about">About</Link></li>
-            <li><Link href="/blog/19">Blog 19</Link></li>
-            <li><Link href="/dashboard">Dashboard</Link></li>
-            <li onClick={goGoogle}><button>google</button></li>
+        <nav className="p-6 bg-orange-100">
+            <ul className="flex gap-x-4 justify-center">
+                <li><Link href="/">Home</Link></li>
+                <li><Link href="/about">About</Link></li>
+                <li><Link href="/blog/19">Blog 19</Link></li>
+                <li><Link href="/dashboard">Dashboard</Link></li>
+                <li onClick={goGoogle}><button>google</button></li>
+            </ul>
+            
         </nav>
     )
 }
