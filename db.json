@@ -1,14 +1,45 @@
 {
-    "todos": [
-        {
-            "id": 1,
-            "title": "Todo 01",
-            "completed": true
-        },
-        {
-            "id": 2,
-            "title": "Todo 02",
-            "completed": false
-        }
-    ]
+  "todos": [
+    {
+      "id": "1",
+      "title": "Todo 01",
+      "status": true
+    },
+    {
+      "id": "2",
+      "title": "Todo 02",
+      "status": true
+    },
+    {
+      "id": "8202",
+      "title": "Todo 03",
+      "status": true
+    },
+    {
+      "id": "5c17",
+      "title": "Todo 400",
+      "status": true
+    },
+    {
+      "id": "0d55",
+      "title": "Todo 05",
+      "status": true
+    },
+    {
+      "id": "0924",
+      "title": "Todo 06",
+      "status": true
+    },
+    {
+      "id": "a318",
+      "title": "Todo 07",
+      "status": true
+    },
+    {
+      "id": "34c4",
+      "title": "Todo 08",
+      "status": false
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
